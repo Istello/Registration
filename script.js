@@ -35,7 +35,7 @@ function reg(){
                 usename: document.getElementById("username").value,
                 password: document.getElementById("password").value
             }
-            localStorage.setItem("user", JSON.stringify(user))jdxrgtk
+            localStorage.setItem("user", JSON.stringify(user))
         }
     }
     else{
